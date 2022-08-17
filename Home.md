@@ -2,4 +2,4 @@ You need to know that when using complements the **ONLY** way to add custom ench
 
 However other features, such as the disenchant system and the extracting mode, should work without problems.
 
-You can find the available complement datapacks by checking the [list](https://github.com/Frektip/Technical-Enchant-Complements/wiki/Complement-list)
+You can find the available complement datapacks by [checking the list](https://github.com/Frektip/Technical-Enchant-Complements/wiki/Complement-list)
