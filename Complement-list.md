@@ -15,7 +15,7 @@ Download it [here](https://www.dropbox.com/s/yos3zl6paxoghli/teplus_better_end_c
 # Better Nether complement
 - For items: Helmet/Chestplate/Leggings/Boots/Axe/Pickaxe/Shovel/Hoe/Sword
 
-- This is a complement for the "[better nether mod](https://www.curseforge.com/minecraft/mc-mods/betterend)"
+- This is a complement for the "[better nether mod](https://www.curseforge.com/minecraft/mc-mods/betternether)"
 
 Download it [here][https://www.dropbox.com/s/45dbk7uv3ofjogf/teplus_better_nether_complement.zip?dl=1]
 
