@@ -26,6 +26,13 @@ Download it [here][https://www.dropbox.com/s/45dbk7uv3ofjogf/teplus_better_nethe
 
 Download it [here](https://www.dropbox.com/s/ia2uvf7nwnreuyk/teplus_impaled_complement.zip?dl=1)
 
+# Upgraded Netherite complement
+- For items: Helmet/Chestplate/Leggings/Boots/Axe/Pickaxe/Shovel/Hoe/Sword/Shield/Bow/Crossbow
+
+- This is a complement for the "[upgraded netherite mod](https://www.curseforge.com/minecraft/mc-mods/upgraded-netherite)"
+
+Download it [here](https://www.planetminecraft.com/data-pack/technical-enchant-renewed-complement-upgraded-netherite/)
+
 # Long Fall Boots complement
 - For items: Boots
 
