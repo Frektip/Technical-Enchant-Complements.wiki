@@ -17,7 +17,7 @@ Download it [here](https://www.dropbox.com/s/kx72tkdsf6j6zzw/teplus_better_end_c
 
 - This is a complement for the "[better nether mod](https://www.curseforge.com/minecraft/mc-mods/betternether)"
 
-Download it [here](https://www.dropbox.com/s/f9yfdmq0oaq7u54/tepcom_better_nether_complement.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/muzxr382dw7z76u/teplus_better_nether_complement.zip?dl=1)
 
 # Impaled complement
 - For items: Trident
