@@ -10,14 +10,14 @@ Download it [here](https://www.dropbox.com/s/0x2f1kg0cjy2ymh/teplus_gofish_compl
 
 - This is a complement for the "[better end mod](https://www.curseforge.com/minecraft/mc-mods/betterend)"
 
-Download it [here](https://www.dropbox.com/s/kx72tkdsf6j6zzw/teplus_better_end_complement.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/008vpjxyze6al8l/teplus_better_end_complement.zip?dl=1)
 
 # Better Nether complement
 - For items: Helmet/Chestplate/Leggings/Boots/Axe/Pickaxe/Shovel/Hoe/Sword
 
 - This is a complement for the "[better nether mod](https://www.curseforge.com/minecraft/mc-mods/betternether)"
 
-Download it [here](https://www.dropbox.com/s/muzxr382dw7z76u/teplus_better_nether_complement.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/u5cirlud2q77egc/teplus_better_nether_complement.zip?dl=1)
 
 # Impaled complement
 - For items: Trident
